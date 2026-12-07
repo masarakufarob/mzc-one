@@ -1,0 +1,6 @@
+{
+  "name": "MZC ONE — Morgan Zintec College ERP",
+  "description": "Complete College Enterprise Resource Planning (ERP) platform for Morgan Zintec College, Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
